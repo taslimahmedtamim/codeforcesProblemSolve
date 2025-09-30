@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
-#define fastio ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL);
+#define fastio ios_base::sync_with_stdio(false); cin.tie(NULL);
 #define endl "\n"
 
 int main(){
@@ -8,7 +8,7 @@ int main(){
 
     map<int,int>m;
     int count = 0;
-    for(int i = 0; i<4; i++)
+    for(int i = 0; i<4; i++){
         int t;
         cin>>t;
         m[t]++;
